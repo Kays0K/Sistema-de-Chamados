@@ -1,0 +1,82 @@
+USUARIOS
+
+###
+
+GET http://localhost:3000/usuarios
+
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "João",
+    "email": "joao@email.com",
+    "senha": "123"
+}
+
+###
+
+PUT http://localhost:3000/usuarios/3
+Content-Type: application/json
+
+{
+    "nome": "Gairo",
+    "email": "gairo@email.com",
+    "senha": "Fire red"
+}
+
+###
+
+DELETE http://localhost:3000/usuarios/2
+
+#LOGIN
+
+###
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "email": "joao@email.com",
+    "senha": "123"
+}
+
+
+#CHAMADOS
+
+###
+
+POST http://localhost:3000/chamados
+Content-Type: application/json
+
+{
+    "nome_chamado": "Erro na tela de login",
+    "usuario_id": 3
+}
+
+###
+
+GET http://localhost:3000/chamados
+
+###
+
+GET http://localhost:3000/chamados?usuario_id=1
+
+###
+
+GET http://localhost:3000/chamados/5
+
+###
+
+PUT http://localhost:3000/chamados/5
+Content-Type: application/json
+
+{
+    "nome_chamado": "Erro na tela de login (Urgente)",
+    "usuario_id": 3
+}
+
+###
+
+DELETE http://localhost:3000/chamados/5
